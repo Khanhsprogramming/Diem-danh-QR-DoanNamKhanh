@@ -1,1 +1,1 @@
-# Diem-danh-QR-DoanNamKhanh
+Đây là phần mềm điểm danh bằng mã Qr được viết nhằm phục vụ bài nghiên cứu khoa học Sóc Sơn 2025
